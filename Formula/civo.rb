@@ -5,20 +5,20 @@
 class Civo < Formula
   desc "CLI for managing Civo resources."
   homepage "https://github.com/civo/cli"
-  version "1.6.1"
+  version "1.6.2"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/civo/cli/releases/download/v1.6.1/civo-1.6.1-darwin-amd64.tar.gz"
-      sha256 "a993c22e6a06d439a53c7641ded696e3f128e2c98f25efead66548561fc7e953"
+      url "https://github.com/civo/cli/releases/download/v1.6.2/civo-1.6.2-darwin-amd64.tar.gz"
+      sha256 "0ebbeea247e20408f24100e6ea858ffc3cb0a6ea02e7bdc6ae227f89ea2103f6"
 
       define_method(:install) do
         bin.install "civo"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/civo/cli/releases/download/v1.6.1/civo-1.6.1-darwin-arm64.tar.gz"
-      sha256 "72124c22b30a24cf3a0c679cd842114e87e9765a6db87eacb180eb5be133a20d"
+      url "https://github.com/civo/cli/releases/download/v1.6.2/civo-1.6.2-darwin-arm64.tar.gz"
+      sha256 "e37fbf4cb16f82e7664464f6ea6b1bbe44ced3c5a6921d31e15d16a2f8af33c4"
 
       define_method(:install) do
         bin.install "civo"
@@ -28,22 +28,22 @@ class Civo < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/civo/cli/releases/download/v1.6.1/civo-1.6.1-linux-amd64.tar.gz"
-      sha256 "92f4ccea1d63c0f2df35ad73ebca8979f58bda878b5d05a94720e50feb7a20e5"
+      url "https://github.com/civo/cli/releases/download/v1.6.2/civo-1.6.2-linux-amd64.tar.gz"
+      sha256 "e0d7f9cd0ba8a6054e90e1f23dadd90e6a9a29fc8002bf6481dd2af8b54eca44"
       define_method(:install) do
         bin.install "civo"
       end
     end
     if Hardware::CPU.arm? && !Hardware::CPU.is_64_bit?
-      url "https://github.com/civo/cli/releases/download/v1.6.1/civo-1.6.1-linux-arm.tar.gz"
-      sha256 "045b79e3feca4a2b1d786a9bbc50bb3a9d14a899043a9c0ff6cff1ecc5eba6d4"
+      url "https://github.com/civo/cli/releases/download/v1.6.2/civo-1.6.2-linux-arm.tar.gz"
+      sha256 "fcb7649fb7a8904472dc21fb222db783e8292ada3c8e96ae145a63e5403dbf63"
       define_method(:install) do
         bin.install "civo"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/civo/cli/releases/download/v1.6.1/civo-1.6.1-linux-arm64.tar.gz"
-      sha256 "876c36f7f0d3daa022d0aa58b08425f46aa495b840ca9a594a7a8845d8030394"
+      url "https://github.com/civo/cli/releases/download/v1.6.2/civo-1.6.2-linux-arm64.tar.gz"
+      sha256 "eb9e687c402a4708ea22918a7dc990e11b19c38304c4a31d10b277069d28b103"
       define_method(:install) do
         bin.install "civo"
       end
